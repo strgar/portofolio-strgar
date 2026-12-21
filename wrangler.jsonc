@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Harus SAMA PERSIS dengan nama Worker di dashboard Cloudflare (di sana: "portofolio").
+  "name": "portofolio",
+  "compatibility_date": "2026-12-17",
+  // Situs statis hasil `next build` (output: "export") ada di folder out/.
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
