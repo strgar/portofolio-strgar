@@ -1,4 +1,3 @@
-// Memecah teks jadi kata-kata; tiap kata terisi warna secara bertahap saat di-scroll (kelas .wd).
 export default function Words({ text }) {
   const words = text.split(" ");
   return words.map((w, i) => (

@@ -2,7 +2,6 @@ import { Fragment } from "react";
 import { about } from "@/lib/data";
 import Words from "@/components/Words";
 
-// "[[kata]]" -> highlight biru dengan garis bawah; sisanya terisi kata demi kata saat scroll.
 function Lead({ text }) {
   const parts = text.split(/(\[\[.*?\]\])/g).filter(Boolean);
   return parts.map((part, i) => {

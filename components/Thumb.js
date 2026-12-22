@@ -1,4 +1,3 @@
-// Thumbnail ilustrasi sederhana per proyek. Ganti dengan <Image> screenshot asli kapan saja.
 export default function Thumb({ id }) {
   const common = {
     className: "th",
@@ -20,7 +19,6 @@ export default function Thumb({ id }) {
         </svg>
       );
     case "nova":
-      // Gelembung chat: asisten AI internal.
       return (
         <svg {...common}>
           <rect width="140" height="96" fill="#1F35F5" />
@@ -33,7 +31,6 @@ export default function Thumb({ id }) {
         </svg>
       );
     case "eeg-sagt":
-      // Gelombang EEG + graf.
       return (
         <svg {...common}>
           <rect width="140" height="96" fill="#E8ECF8" />
